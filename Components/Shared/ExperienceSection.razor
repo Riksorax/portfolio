@@ -1,0 +1,90 @@
+<section id="experience" class="section bg-gray">
+    <div class="container">
+        <h2 class="section-title text-center">Werdegang</h2>
+
+        <div class="row">
+            <div class="col-12 col-lg-7 mb-5 mb-lg-0">
+                <h3 class="timeline-heading">Beruf</h3>
+                <ol class="timeline">
+                    @foreach (var entry in Work)
+                    {
+                        <li class="timeline-item">
+                            <span class="timeline-period">@entry.Period</span>
+                            <h4 class="timeline-title">@entry.Title</h4>
+                            <p class="timeline-place">@entry.Place</p>
+                            @if (entry.Points.Length > 0)
+                            {
+                                <ul class="timeline-points">
+                                    @foreach (var point in entry.Points)
+                                    {
+                                        <li>@point</li>
+                                    }
+                                </ul>
+                            }
+                        </li>
+                    }
+                </ol>
+            </div>
+
+            <div class="col-12 col-lg-5">
+                <h3 class="timeline-heading">Ausbildung</h3>
+                <ol class="timeline">
+                    @foreach (var entry in Education)
+                    {
+                        <li class="timeline-item">
+                            <span class="timeline-period">@entry.Period</span>
+                            <h4 class="timeline-title">@entry.Title</h4>
+                            <p class="timeline-place">@entry.Place</p>
+                        </li>
+                    }
+                </ol>
+
+                <h3 class="timeline-heading mt-4">Weiterbildung</h3>
+                <ul class="cert-list">
+                    @foreach (var cert in Certificates)
+                    {
+                        <li><i class="fas fa-certificate" aria-hidden="true"></i>@cert</li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+@code {
+    private sealed record Entry(string Period, string Title, string Place, string[] Points);
+
+    private static readonly Entry[] Work =
+    [
+        new("seit 04/2022", "Full-Stack Software Entwickler", "CHEFS CULINAR West GmbH & Co. KG, Goch",
+        [
+            "Web- und Mobile-Anwendungen end-to-end mit C#/.NET, Blazor Server und Razor Pages",
+            "Komplette CI/CD-Pipeline in Azure DevOps eigenständig konzipiert und aufgebaut",
+            "Softwarearchitektur, REST-API-Design und Datenmodellierung",
+            "Qualitätssicherung mit Unit- und Integrationstests (xUnit)",
+            "Fachliche Betreuung von Auszubildenden inklusive Code-Reviews",
+        ]),
+        new("nebenberuflich", "Selbstständiger Softwareentwickler", "Web-Apps, mobile Apps und Hosting",
+        [
+            "Eigene Produkte und Kundenprojekte von der Idee bis zum Betrieb",
+            "Eigener Server mit Docker, Traefik und automatisierten Deployments",
+        ]),
+        new("03/2017 – 03/2022", "Fachkraft für Lagerlogistik", "CHEFS CULINAR West GmbH & Co. KG, Goch",
+        [
+            "Interner Quereinstieg in die Softwareentwicklung im selben Unternehmen",
+        ]),
+    ];
+
+    private static readonly Entry[] Education =
+    [
+        new("geplant 2027", "Fachinformatiker für Anwendungsentwicklung (IHK)", "Externenprüfung", []),
+        new("2013 – 2016", "Fachkraft für Lagerlogistik", "Ausbildung", []),
+        new("2010 – 2013", "Maler und Lackierer", "Ausbildung", []),
+    ];
+
+    private static readonly string[] Certificates =
+    [
+        "ASP.NET Core – C# Anwendungen & WebAPIs (Udemy, 2022)",
+        "Flutter & Dart – Native iOS & Android Apps (Udemy, 2023)",
+    ];
+}

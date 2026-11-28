@@ -688,3 +688,128 @@ h1:focus {
 .social-link:hover {
     background-color: var(--primary);
 }
+/* Projects: Details */
+.card-subtitle {
+    color: var(--primary);
+    font-weight: 500;
+    font-size: 0.95rem;
+    margin-bottom: 0.75rem;
+}
+
+.card-highlights {
+    padding-left: 1.1rem;
+    margin-bottom: 1.25rem;
+    color: var(--gray-600);
+    font-size: 0.925rem;
+}
+
+.card-highlights li {
+    margin-bottom: 0.35rem;
+}
+
+.card-footer {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 1.25rem;
+}
+
+/* Experience Section */
+.timeline-heading {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 1.25rem;
+}
+
+.timeline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-left: 2px solid var(--gray-300);
+}
+
+.timeline-item {
+    position: relative;
+    padding: 0 0 1.75rem 1.5rem;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -7px;
+    top: 0.35rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--gray-100);
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-period {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--secondary);
+}
+
+.timeline-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0.15rem 0 0.1rem;
+}
+
+.timeline-place {
+    color: var(--gray-600);
+    margin-bottom: 0.5rem;
+}
+
+.timeline-points {
+    padding-left: 1.1rem;
+    color: var(--gray-600);
+    font-size: 0.925rem;
+    margin: 0;
+}
+
+.timeline-points li {
+    margin-bottom: 0.25rem;
+}
+
+.cert-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: var(--gray-600);
+}
+
+.cert-list li {
+    display: flex;
+    gap: 0.6rem;
+    align-items: baseline;
+    margin-bottom: 0.5rem;
+}
+
+.cert-list i {
+    color: var(--primary);
+}
+
+@media (min-width: 992px) {
+    .col-lg-5 {
+        flex: 0 0 41.666667%;
+        max-width: 41.666667%;
+    }
+
+    .col-lg-7 {
+        flex: 0 0 58.333333%;
+        max-width: 58.333333%;
+    }
+
+    .mb-lg-0 {
+        margin-bottom: 0;
+    }
+}

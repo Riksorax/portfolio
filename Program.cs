@@ -1,5 +1,4 @@
 using Portfolio.Components;
-using Portfolio.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -7,7 +6,6 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
 
-builder.Services.AddHttpClient<GitHubService>();
 
 var app = builder.Build();
 

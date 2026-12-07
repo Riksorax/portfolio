@@ -23,6 +23,35 @@
     <meta property="og:image" content="https://frank-speu.de/web-app-manifest-512x512.png">
     <meta property="og:url" content="https://frank-speu.de/">
     <meta property="og:type" content="website">
+
+    <!-- Structured data (schema.org): connects the name with this site, the agency and the profiles -->
+    <script type="application/ld+json">
+    {
+        "@@context": "https://schema.org",
+        "@@type": "Person",
+        "@@id": "https://frank-speu.de/#person",
+        "name": "Frank Speulmans",
+        "url": "https://frank-speu.de/",
+        "image": "https://frank-speu.de/images/profilbild.webp",
+        "jobTitle": "Full-Stack Software Developer",
+        "address": {
+            "@@type": "PostalAddress",
+            "addressLocality": "Goch",
+            "addressRegion": "Nordrhein-Westfalen",
+            "addressCountry": "DE"
+        },
+        "worksFor": {
+            "@@type": "Organization",
+            "@@id": "https://webappniederrhein.de/#organization",
+            "name": "Web und App Entwicklung am Niederrhein",
+            "url": "https://webappniederrhein.de/"
+        },
+        "sameAs": [
+            "https://github.com/Riksorax",
+            "https://www.linkedin.com/in/frank-speulmans/"
+        ]
+    }
+    </script>
 </head>
 
 <body>

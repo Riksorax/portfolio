@@ -1,0 +1,7 @@
+# robots.txt fuer frank-speu.de
+# Alle Suchmaschinen duerfen die komplette Seite crawlen.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://frank-speu.de/sitemap.xml
